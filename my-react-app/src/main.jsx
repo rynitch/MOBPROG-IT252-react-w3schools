@@ -1,12 +1,14 @@
 import { createRoot } from 'react-dom/client';
-import styles from './Button.module.css';
+import { Suspense } from 'react';
+import MyFruits from './Fruits';
+//Click the "Fruits.jsx" tab to check out the Fruits.jsx file
 
 function App() {
   return (
     <div>
-      <button className={styles.mybutton}>
-        My Button
-      </button>
+      <Suspense fallback={<div>Loading...</div>}>
+        <MyFruits />
+      </Suspense>
     </div>
   );
 }
