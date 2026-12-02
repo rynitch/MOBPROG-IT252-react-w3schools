@@ -1,17 +1,15 @@
 import { createRoot } from 'react-dom/client'
 
-function MyCars() {
-  const cars = ['Ford', 'BMW', 'Audi'];
+function MyForm() {
   return (
-    <>
-      <h1>My Cars:</h1>
-      <ul>
-        {cars.map((car) => <li>I am a { car }</li>)}
-      </ul>
-    </>
-  );
+    <form>
+      <label>Enter your name:
+        <input type="text" />
+      </label>
+    </form>
+  )
 }
 
 createRoot(document.getElementById('root')).render(
-  <MyCars />
+  <MyForm />
 );
