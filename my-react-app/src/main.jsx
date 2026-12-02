@@ -1,7 +1,7 @@
 import { createRoot } from 'react-dom/client';
 import { Suspense } from 'react';
-import MyFruits from './Fruits';
-//Click the "Fruits.jsx" tab to check out the Fruits.jsx file
+import MyFruits from './fruits';
+//Click the "fruits.jsx" tab to check out the Fruits.jsx file
 
 function App() {
   return (
