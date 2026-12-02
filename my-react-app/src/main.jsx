@@ -1,15 +1,17 @@
 import { createRoot } from 'react-dom/client'
 
-//Check out the index.html file, were we have added some styles.
+function Fruit() {
+  const x = 5;
+  let y = "Apple";
+  if (x < 10) {
+    y = "Banana";
+  }
 
-function Car() {
   return (
-    <h1 className="myclass">Hello World</h1>
+    <h1>{y}</h1>
   );
 }
 
 createRoot(document.getElementById('root')).render(
-  <Car />
+  <Fruit />
 );
-
-                    
