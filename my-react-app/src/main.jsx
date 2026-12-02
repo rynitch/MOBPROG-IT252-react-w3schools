@@ -1,38 +1,32 @@
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { useState, useTransition } from 'react';
 
-function Home() {
-  return <h1>Home Page</h1>;
-}
+function SearchBar() {
+  const [text, setText] = useState('');
+  const [results, setResults] = useState('');
+  const [isPending, startTransition] = useTransition();
 
-function About() {
-  return <h1>About Page</h1>;
-}
+  const handleChange = (e) => {
+    // Urgent: Update input right away
+    setText(e.target.value);
 
-function Contact() {
-  return <h1>Contact Page</h1>;
-}
+    // Non-urgent: Update search results
+    startTransition(() => {
+      setResults(e.target.value);
+    });
+  };
 
-function App() {
   return (
-    <BrowserRouter>
-      {/* Navigation */}
-      <nav>
-        <Link to="/">Home</Link> |{" "}
-        <Link to="/about">About</Link> |{" "}
-        <Link to="/contact">Contact</Link>
-      </nav>
-
-      {/* Routes */}
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
-    </BrowserRouter>
+    <div>
+      <input value={text} onChange={handleChange} />
+      {isPending ? (
+        <p>Loading...</p>
+      ) : (
+        <p>Search results for: {results}</p>
+      )}
+    </div>
   );
 }
-
 createRoot(document.getElementById('root')).render(
-  <App />
+  <SearchBar />
 );
