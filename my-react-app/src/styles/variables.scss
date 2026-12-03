@@ -1,6 +1,7 @@
 $navy: #182a70;
 $cream: #f8faff;
 $yellow: #f1c41b;
+$gold-dark: #d9ab12;
 $mobile-breakpoint: 700px;
 
 :root {
@@ -25,18 +26,18 @@ $mobile-breakpoint: 700px;
   --bg: #{$navy};
   --text: #{$cream};
 
-  --header-bg: #{$cream};
+  --header-bg: #{$gold-dark};
   --header-text: #{$navy};
   --header-name: #{$navy};
 
   --card-bg: rgba(248, 250, 255, 0.08);
   --card-text: #{$cream};
-  --card-title: #{$cream};
-  --border: #{$cream};
-  --hover: #{$yellow};
+  --card-title: #{$yellow};
+  --border: #{$yellow};
+  --hover: #{$cream};
 
-  --btn-bg: #{$navy};
-  --btn-text: #{$cream};
+  --btn-bg: #{$yellow};
+  --btn-text: #{$navy};
 }
 
 .legacy-badge {
