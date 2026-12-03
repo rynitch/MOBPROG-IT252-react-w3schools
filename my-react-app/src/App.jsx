@@ -89,9 +89,6 @@ const PortfolioContent = () => {
 
         <div className={headerStyles.navLinks}>
           <Link to="/">Home</Link>
-          <Link to="/about">About</Link>
-          <Link to="/projects">Projects</Link>
-          <Link to="/contact">Contact</Link>
           <button
             className="btn-primary"
             onClick={() => dispatch({ type: 'TOGGLE_THEME' })}
