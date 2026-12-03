@@ -1,10 +1,60 @@
-$apc-blue: #003366; 
-$apc-gold: #f2a900; 
-$mobile-breakpoint: 768px; 
- 
-.apc-banner { 
-  background-color: $apc-blue; 
-  color: $apc-gold; 
-  padding: 1rem; 
-  text-align: center; 
-} 
+$navy: #182a70;
+$cream: #f8faff;
+$yellow: #f1c41b;
+$mobile-breakpoint: 700px;
+
+:root {
+  --bg: #{$cream};
+  --text: #{$navy};
+
+  --header-bg: #{$navy};
+  --header-text: #{$cream};
+  --header-name: #{$yellow};
+
+  --card-bg: #{$navy};
+  --card-text: #{$cream};
+  --card-title: #{$yellow};
+  --border: #{$yellow};
+  --hover: #{$yellow};
+
+  --btn-bg: #{$yellow};
+  --btn-text: #{$navy};
+}
+
+[data-theme='dark'] {
+  --bg: #{$navy};
+  --text: #{$cream};
+
+  --header-bg: #{$cream};
+  --header-text: #{$navy};
+  --header-name: #{$navy};
+
+  --card-bg: rgba(248, 250, 255, 0.08);
+  --card-text: #{$cream};
+  --card-title: #{$cream};
+  --border: #{$cream};
+  --hover: #{$yellow};
+
+  --btn-bg: #{$navy};
+  --btn-text: #{$cream};
+}
+
+.legacy-badge {
+  background-color: var(--card-bg);
+  color: var(--card-text);
+  padding: 0.6rem 1rem;
+  margin: 0.8rem 30px;
+  border-radius: 10px;
+  border-left: 6px solid var(--border);
+  box-shadow: 0 4px 8px rgba($navy, 0.3);
+  text-align: center;
+
+  p {
+    margin: 0;
+  }
+
+  @media (max-width: $mobile-breakpoint) {
+    margin: 0.8rem 10px;
+    font-size: 14px;
+  }
+}
