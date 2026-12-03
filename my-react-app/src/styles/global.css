@@ -1,3 +1,18 @@
+/* Light Mode Page Background & Dots */
+body {
+  background-color: var(--bg) !important;
+  background-image: radial-gradient(rgba(24, 42, 112, 0.25) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+  color: var(--text) !important;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Dark Mode Page Background & Dots */
+[data-theme='dark'] body {
+  background-color: var(--bg) !important;
+  background-image: radial-gradient(rgba(248, 250, 255, 0.2) 1.5px, transparent 1.5px);
+  color: var(--text) !important;
+}
 /* Ensure containers stretch full width so the card centers properly */
 .container {
   width: 100%;
