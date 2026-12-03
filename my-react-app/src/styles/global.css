@@ -1,27 +1,10 @@
-/* Dotted page background matching the aesthetic */
-body {
-  background-color: var(--bg);
-  background-image: radial-gradient(rgba(24, 42, 112, 0.25) 1.5px, transparent 1.5px);
-  background-size: 28px 28px;
-  color: var(--text);
-  transition: background-color 0.25s ease, color 0.25s ease;
-}
-
-/* Centers the Profile Card on the screen */
-.home-wrapper {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 2.5rem 1rem;
-}
-
-/* Main Navy Profile Card */
+/* Main Navy Profile Card - Landscape on Desktop */
 .profile-card {
   background-color: var(--card-bg); /* #182a70 in light mode */
   color: var(--card-text);
   width: 100%;
-  max-width: 390px;
-  padding: 2rem 1.5rem;
+  max-width: 720px; /* Wider landscape width */
+  padding: 2.25rem 2rem;
   border-radius: 16px;
   border: 2px solid var(--border); /* #f1c41b yellow border */
   box-shadow: 0 10px 25px rgba(24, 42, 112, 0.25);
@@ -36,24 +19,33 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  color: var(--card-title); /* #f1c41b yellow */
-  margin-bottom: 1.5rem;
+  gap: 0.6rem;
+  color: var(--card-title);
+  margin-bottom: 2rem;
 }
 
 .card-header-deco h2 {
-  font-size: 1.05rem;
+  font-size: 1.2rem;
   font-weight: 700;
   margin: 0;
 }
 
-/* Vertical Stack of Circular Links */
+/* Stacked on Mobile, Side-by-Side Row on Landscape/Desktop */
 .card-nav-list {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.4rem;
+  justify-content: center;
+  gap: 1.75rem;
   width: 100%;
+}
+
+@media (min-width: 700px) {
+  .card-nav-list {
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 2rem;
+  }
 }
 
 .card-nav-item {
@@ -61,21 +53,21 @@ body {
   flex-direction: column;
   align-items: center;
   text-decoration: none;
-  color: var(--card-text); /* #f8faff cream/white */
+  color: var(--card-text);
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 1rem;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
 .card-nav-item:hover {
-  transform: translateY(-4px);
-  color: var(--hover); /* turns yellow on hover */
+  transform: translateY(-5px);
+  color: var(--hover);
 }
 
-/* White Circle with Yellow Border */
+
 .circle-icon-wrapper {
-  width: 115px;
-  height: 115px;
+  width: 125px;
+  height: 125px;
   border-radius: 50%;
   background-color: #f8faff;
   border: 3px solid var(--border);
@@ -83,7 +75,7 @@ body {
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.65rem;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
@@ -95,7 +87,7 @@ body {
 
 /* Bottom Decorative Divider */
 .card-footer-deco {
-  margin-top: 1.75rem;
+  margin-top: 2rem;
   color: var(--card-title);
   font-size: 0.95rem;
   letter-spacing: 2px;
