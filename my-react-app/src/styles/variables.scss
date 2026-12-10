@@ -23,22 +23,22 @@ $mobile-breakpoint: 700px;
 
   --btn-bg: #{$terracotta};
   --btn-text: #{$oatmeal-cream};
-}
 
-[data-theme='dark'] {
-  --bg: #{$dark-moss};
-  --text: #{$oatmeal-cream};
+  &[data-theme='dark'] {
+    --bg: #{$dark-moss};
+    --text: #{$oatmeal-cream};
 
-  --header-bg: #{$espresso-brown};
-  --header-text: #{$oatmeal-cream};
-  --header-name: #{$soft-peach};
+    --header-bg: #{$espresso-brown};
+    --header-text: #{$oatmeal-cream};
+    --header-name: #{$soft-peach};
 
-  --card-bg: #{$moss-card};
-  --card-text: #{$oatmeal-cream};
-  --card-title: #{$soft-peach};
-  --border: #{$terracotta};
-  --hover: #{$terracotta};
+    --card-bg: #{$moss-card};
+    --card-text: #{$oatmeal-cream};
+    --card-title: #{$soft-peach};
+    --border: #{$terracotta};
+    --hover: #{$terracotta};
 
-  --btn-bg: #{$terracotta};
-  --btn-text: #{$oatmeal-cream};
+    --btn-bg: #{$terracotta};
+    --btn-text: #{$oatmeal-cream};
+  }
 }
