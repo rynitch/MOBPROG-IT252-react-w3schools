@@ -4,19 +4,19 @@ const Gallery = ({ onSelectPhoto }) => {
   const photos = [
     {
       id: 1,
-      src: '/img/img0.png',
+      src: '/img/img0.jpg',
       title: 'Cottage Garden Snapshot',
       caption: 'Cozy afternoon tea and sunny window vibes 🐾',
     },
     {
       id: 2,
-      src: '/img/img2.png',
+      src: '/img/img2.jpg',
       title: 'Sketchbook & Wildflowers',
       caption: 'Digital and traditional drawing projects 🌿',
     },
     {
       id: 3,
-      src: '/img/img1.png',
+      src: '/img/img1.jpg',
       title: 'Purr-fect Study Corner',
       caption: 'Coding React apps with warm matcha and cat vibes 🍵',
     },
