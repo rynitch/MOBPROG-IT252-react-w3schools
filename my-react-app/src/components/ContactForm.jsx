@@ -1,22 +1,21 @@
-import React, { useState, useRef, forwardRef } from 'react';
-
-const CottageInput = forwardRef(({ label, ...props }, ref) => (
-  <label style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', fontWeight: 700 }}>
-    {label}
-    <input ref={ref} {...props} />
-  </label>
-));
+import React, { useState, useRef } from 'react';
 
 const ContactForm = () => {
   const nameInputRef = useRef(null);
-
   const [formData, setFormData] = useState({
     name: '',
     catCompanion: 'Sleepy Calico 🐈',
-    cozinessRating: '5 - Purrfect!',
-    subscribeTeaNotes: true,
-    message: '',
+    coziness: '5 - Purrfect!',
+    comment: '',
+    subscribe: true,
   });
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleFocus = () => {
+    if (nameInputRef.current) {
+      nameInputRef.current.focus();
+    }
+  };
 
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
@@ -28,107 +27,119 @@ const ContactForm = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert(
-      `🐾 Thank you for signing Reyna's Cottage Guestbook, ${formData.name}!\n` +
-      `Cat Companion: ${formData.catCompanion}\n` +
-      `Cozy Rating: ${formData.cozinessRating}\n` +
-      `Tea Newsletter: ${formData.subscribeTeaNotes ? 'Yes 🍵' : 'No'}\n` +
-      `Note: "${formData.message}"`
-    );
-    setFormData({
-      name: '',
-      catCompanion: 'Sleepy Calico 🐈',
-      cozinessRating: '5 - Purrfect!',
-      subscribeTeaNotes: true,
-      message: '',
-    });
+    setSubmitted(true);
   };
 
   return (
     <section className="guestbook-card">
-      <h2 style={{ color: 'var(--card-title)', textAlign: 'center' }}>
-        🌿 COTTAGE GUESTBOOK &amp; VISITOR SURVEY 🐾
-      </h2>
-      <p style={{ textAlign: 'center', marginTop: '0.4rem', fontSize: '0.92rem' }}>
-        Leave a note, pick your cottage cat, and rate the coziness!
-      </p>
-
-      <div style={{ textAlign: 'center', marginTop: '0.75rem' }}>
-        <button
-          type="button"
-          className="view-details-btn"
-          onClick={() => nameInputRef.current && nameInputRef.current.focus()}
-        >
+      <div className="guestbook-header">
+        <h2>🌿 GUESTBOOK &amp; VISITOR SURVEY 🐾</h2>
+        <p>Leave a note, pick your cottage cat, and rate the coziness!</p>
+        <button type="button" onClick={handleFocus} className="focus-btn">
           ✍️ Focus Name Input
         </button>
       </div>
 
-      <form className="guestbook-form" onSubmit={handleSubmit}>
-        <CottageInput
-          ref={nameInputRef}
-          label="Your Name / Nickname:"
-          type="text"
-          name="name"
-          placeholder="e.g., Mochi"
-          value={formData.name}
-          onChange={handleChange}
-          required
-        />
-
-        <label>
-          Pick Your Cottage Cat Companion:
-          <select name="catCompanion" value={formData.catCompanion} onChange={handleChange}>
-            <option value="Sleepy Calico 🐈">Sleepy Calico 🐈</option>
-            <option value="Cozy Ginger Cat 🧡">Cozy Ginger Cat 🧡</option>
-            <option value="Garden Tuxedo Cat 🌿">Garden Tuxedo Cat 🌿</option>
-            <option value="Cottage Cream Kitten 🍵">Cottage Cream Kitten 🍵</option>
-          </select>
-        </label>
-
-        <fieldset style={{ border: '1.5px dashed var(--border)', borderRadius: '10px', padding: '0.75rem' }}>
-          <legend style={{ padding: '0 0.4rem', fontWeight: 700 }}>How cozy is this portfolio?</legend>
-          {['5 - Purrfect!', '4 - Very Cozy', '3 - Warm & Nice'].map((option) => (
-            <label
-              key={option}
-              style={{ flexDirection: 'row', alignItems: 'center', gap: '0.5rem', fontWeight: 500, marginTop: '0.3rem' }}
-            >
-              <input
-                type="radio"
-                name="cozinessRating"
-                value={option}
-                checked={formData.cozinessRating === option}
-                onChange={handleChange}
-              />
-              {option}
-            </label>
-          ))}
-        </fieldset>
-
-        <label style={{ flexDirection: 'row', alignItems: 'center', gap: '0.5rem', fontWeight: 600 }}>
+      <form onSubmit={handleSubmit} className="guestbook-form">
+        <div className="form-group">
+          <label htmlFor="guest-name">Your Name / Nickname:</label>
           <input
-            type="checkbox"
-            name="subscribeTeaNotes"
-            checked={formData.subscribeTeaNotes}
-            onChange={handleChange}
-          />
-          Send me virtual cottage cat &amp; tea notes 🍵
-        </label>
-
-        <label>
-          Leave a Comment / Guestbook Note:
-          <textarea
-            name="message"
-            rows="3"
-            placeholder="Write a sweet message..."
-            value={formData.message}
+            id="guest-name"
+            ref={nameInputRef}
+            type="text"
+            name="name"
+            placeholder="e.g., Ryn"
+            value={formData.name}
             onChange={handleChange}
             required
           />
+        </div>
+
+        <div className="form-group">
+          <label htmlFor="cat-companion">Pick Your Cat Companion:</label>
+          <select
+            id="cat-companion"
+            name="catCompanion"
+            value={formData.catCompanion}
+            onChange={handleChange}
+          >
+            <option value="Sleepy Calico 🐈">Sleepy Oreo 🐈</option>
+            <option value="Chubby Orange Tabby 🍊">Chubby Orange Mochi 🍊</option>
+            <option value="Tuxedo Tea Master 🍵">Mavin Tea Master 🍵</option>
+          </select>
+        </div>
+
+        <fieldset className="coziness-fieldset">
+          <legend>How cozy is this portfolio?</legend>
+          <div className="radio-group">
+            <label className="radio-option">
+              <input
+                type="radio"
+                name="coziness"
+                value="5 - Purrfect!"
+                checked={formData.coziness === '5 - Purrfect!'}
+                onChange={handleChange}
+              />
+              <span>5 - Purrfect! 🐾</span>
+            </label>
+
+            <label className="radio-option">
+              <input
+                type="radio"
+                name="coziness"
+                value="4 - Very Cozy"
+                checked={formData.coziness === '4 - Very Cozy'}
+                onChange={handleChange}
+              />
+              <span>4 - Very Cozy ✨</span>
+            </label>
+
+            <label className="radio-option">
+              <input
+                type="radio"
+                name="coziness"
+                value="3 - Warm & Nice"
+                checked={formData.coziness === '3 - Warm & Nice'}
+                onChange={handleChange}
+              />
+              <span>3 - Warm &amp; Nice ☕</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div className="form-group">
+          <label htmlFor="guest-comment">Leave a Comment / Guestbook Note:</label>
+          <textarea
+            id="guest-comment"
+            name="comment"
+            rows="4"
+            placeholder="Write a sweet message..."
+            value={formData.comment}
+            onChange={handleChange}
+            required
+          />
+        </div>
+
+        <label className="checkbox-option">
+          <input
+            type="checkbox"
+            name="subscribe"
+            checked={formData.subscribe}
+            onChange={handleChange}
+          />
+          <span>Send me virtual cottage cat &amp; tea notes 🍵</span>
         </label>
 
-        <button type="submit" className="btn-primary">
-          🐾 Submit Guestbook Survey
-        </button>
+        <div>
+          <button type="submit">🐾 Submit Guestbook Survey</button>
+        </div>
+
+        {submitted && (
+          <div className="guestbook-success">
+            🌿 Thank you, <strong>{formData.name || 'Friend'}</strong>! Your{' '}
+            <strong>{formData.catCompanion}</strong> saved your note! 🐾
+          </div>
+        )}
       </form>
     </section>
   );
