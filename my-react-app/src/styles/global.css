@@ -146,6 +146,17 @@ nav button,
   padding: 1rem 0 2rem;
 }
 
+.projects-section img {
+  width: 100%;
+  max-width: 400px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  margin: 0 auto 0.75rem;
+  display: block;
+}
+
 .projects-header h1 {
   font-size: 1.8rem;
   margin-bottom: 0.35rem;
