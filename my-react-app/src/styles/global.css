@@ -127,9 +127,10 @@ body {
 }
 
 .circle-icon-wrapper img {
-  width: 82%;
-  height: 82%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .card-footer-deco {
