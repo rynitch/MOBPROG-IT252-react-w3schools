@@ -1,36 +1,36 @@
 import React, { useState } from 'react';
 
-const Gallery = ({ onSelectPhoto }) => {
+const Gallery = () => {
   const photos = [
     {
       id: 1,
       src: '/img/me.jpg',
-      title: 'About Me'
+      title: 'About Me',
     },
     {
       id: 2,
       src: '/img/me n bebe.jpg',
-      title: 'Moments'
+      title: 'Special Moments',
     },
     {
       id: 3,
       src: '/img/bday date.jpg',
-      title: 'Birthday'
+      title: 'Birthday Date',
     },
     {
       id: 4,
       src: '/img/bffs.jpg',
-      title: 'Friends'
+      title: 'Best Friends',
     },
     {
       id: 5,
       src: '/img/cats.jpg',
-      title: 'Cozy Cats'
+      title: 'Cozy Cats',
     },
     {
       id: 6,
       src: '/img/oreocat.jpg',
-      title: 'Oreo Cat'
+      title: 'Oreo Cat',
     },
   ];
 
@@ -50,7 +50,7 @@ const Gallery = ({ onSelectPhoto }) => {
     <section className="projects-section">
       <div className="projects-header">
         <h1>🐾 MY PHOTO GALLERY</h1>
-        <p>Use the arrows or dots to browse, or click the photo to preview it.</p>
+        <p>Use the arrows or dots to browse through my snapshots.</p>
       </div>
       <hr className="projects-divider" />
 
@@ -64,13 +64,9 @@ const Gallery = ({ onSelectPhoto }) => {
           ❮
         </button>
 
-        <div
-          className="carousel-slide"
-          onClick={() => onSelectPhoto && onSelectPhoto(currentPhoto.title)}
-        >
+        <div className="carousel-slide">
           <img src={currentPhoto.src} alt={currentPhoto.title} />
           <h3>{currentPhoto.title}</h3>
-          <p className="project-meta">{currentPhoto.caption}</p>
         </div>
 
         <button
