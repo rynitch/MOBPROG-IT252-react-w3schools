@@ -4,7 +4,7 @@ const ContactForm = () => {
   const nameInputRef = useRef(null);
   const [formData, setFormData] = useState({
     name: '',
-    catCompanion: 'Sleepy Calico 🐈',
+    catCompanion: 'Sleepy Oreo 🍪',
     coziness: '5 - Purrfect!',
     comment: '',
     subscribe: true,
@@ -63,8 +63,8 @@ const ContactForm = () => {
             value={formData.catCompanion}
             onChange={handleChange}
           >
-            <option value="Sleepy Calico 🐈">Sleepy Oreo 🐈</option>
-            <option value="Chubby Orange Tabby 🍊">Chubby Orange Mochi 🍊</option>
+            <option value="Sleepy Calico 🍪">Sleepy Oreo 🍪</option>
+            <option value="Chubby Orange Tabby 🐈">Chubby Orange Mochi 🐈</option>
             <option value="Tuxedo Tea Master 🍵">Mavin Tea Master 🍵</option>
           </select>
         </div>
