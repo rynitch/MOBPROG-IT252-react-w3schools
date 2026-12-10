@@ -189,3 +189,70 @@ nav button,
   font-weight: 700;
   letter-spacing: 0.04em;
   cursor: pointer;
+
+.guestbook-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.guestbook-header p {
+  margin: 0.35rem 0 0.75rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.coziness-fieldset {
+  border: 2px dashed var(--border);
+  border-radius: 14px;
+  padding: 0.9rem 1.2rem;
+}
+
+.coziness-fieldset legend {
+  font-weight: 700;
+  padding: 0 0.5rem;
+  color: var(--card-title);
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 0.35rem;
+}
+
+.radio-option,
+.checkbox-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.radio-option input[type="radio"],
+.checkbox-option input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  accent-color: var(--btn-bg);
+  cursor: pointer;
+}
+
+.guestbook-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.guestbook-success {
+  margin-top: 0.5rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 2px dashed var(--border);
+  background-color: #fdf8f2;
+  color: #4a3728;
+  text-align: center;
+}
