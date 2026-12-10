@@ -14,21 +14,21 @@ const Home = () => {
         <nav className="card-nav-list" aria-label="Portfolio Sections">
           <Link to="/about" className="card-nav-item">
             <div className="circle-icon-wrapper">
-              <img src="/img/img3.png" alt="About Me Cat Icon" />
+              <img src="/img/img3.jpg" alt="About Me Cat Icon" />
             </div>
             <span>About Me</span>
           </Link>
 
           <Link to="/projects" className="card-nav-item">
             <div className="circle-icon-wrapper">
-              <img src="/img/img2.png" alt="Projects Cat Icon" />
+              <img src="/img/img2.jpg" alt="Projects Cat Icon" />
             </div>
             <span>My Projects</span>
           </Link>
 
           <Link to="/contact" className="card-nav-item">
             <div className="circle-icon-wrapper">
-              <img src="/img/img1.png" alt="Guestbook Cat Icon" />
+              <img src="/img/img1.jpg" alt="Guestbook Cat Icon" />
             </div>
             <span>Guestbook &amp; Survey</span>
           </Link>
