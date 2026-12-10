@@ -1,1 +1,44 @@
+$oatmeal-cream: #fdf8f2;
+$espresso-brown: #4a3728;
+$sage-green: #6b8e6b;
+$terracotta: #d9826c;
+$soft-peach: #f4d6cc;
+$dark-moss: #263026;
+$moss-card: #344234;
+$mobile-breakpoint: 700px;
 
+:root {
+  --bg: #{$oatmeal-cream};
+  --text: #{$espresso-brown};
+
+  --header-bg: #{$sage-green};
+  --header-text: #{$oatmeal-cream};
+  --header-name: #{$soft-peach};
+
+  --card-bg: #{$sage-green};
+  --card-text: #{$oatmeal-cream};
+  --card-title: #{$soft-peach};
+  --border: #{$terracotta};
+  --hover: #{$soft-peach};
+
+  --btn-bg: #{$terracotta};
+  --btn-text: #{$oatmeal-cream};
+}
+
+[data-theme='dark'] {
+  --bg: #{$dark-moss};
+  --text: #{$oatmeal-cream};
+
+  --header-bg: #{$espresso-brown};
+  --header-text: #{$oatmeal-cream};
+  --header-name: #{$soft-peach};
+
+  --card-bg: #{$moss-card};
+  --card-text: #{$oatmeal-cream};
+  --card-title: #{$soft-peach};
+  --border: #{$terracotta};
+  --hover: #{$terracotta};
+
+  --btn-bg: #{$terracotta};
+  --btn-text: #{$oatmeal-cream};
+}
