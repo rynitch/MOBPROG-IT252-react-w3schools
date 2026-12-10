@@ -7,7 +7,7 @@ const Home = () => {
       <section className="profile-card">
         <div className="card-header-deco">
           <span>🌿</span>
-          <h2>🐾 Welcome to Reyna&apos;s Cozy Cottage Portfolio 🐾</h2>
+          <h2>🐾 Welcome to Reyna&apos;s Portfolio 🐾</h2>
           <span>🌿</span>
         </div>
 
