@@ -4,21 +4,33 @@ const Gallery = ({ onSelectPhoto }) => {
   const photos = [
     {
       id: 1,
-      src: '/img/img0.jpg',
-      title: 'Cottage Garden Snapshot',
-      caption: 'Cozy afternoon tea and sunny window vibes 🐾',
+      src: '/img/me.jpg',
+      title: 'About Me'
     },
     {
       id: 2,
-      src: '/img/img2.jpg',
-      title: 'Sketchbook & Wildflowers',
-      caption: 'Digital and traditional drawing projects 🌿',
+      src: '/img/me n bebe.jpg',
+      title: 'Moments'
     },
     {
       id: 3,
-      src: '/img/img1.jpg',
-      title: 'Purr-fect Study Corner',
-      caption: 'Coding React apps with warm matcha and cat vibes 🍵',
+      src: '/img/bday date.jpg',
+      title: 'Birthday'
+    },
+    {
+      id: 4,
+      src: '/img/bffs.jpg',
+      title: 'Friends'
+    },
+    {
+      id: 5,
+      src: '/img/cats.jpg',
+      title: 'Cozy Cats'
+    },
+    {
+      id: 6,
+      src: '/img/oreocat.jpg',
+      title: 'Oreo Cat'
     },
   ];
 
@@ -37,7 +49,7 @@ const Gallery = ({ onSelectPhoto }) => {
   return (
     <section className="projects-section">
       <div className="projects-header">
-        <h1>🐾 MY PHOTO GALLERY CAROUSEL</h1>
+        <h1>🐾 MY PHOTO GALLERY</h1>
         <p>Use the arrows or dots to browse, or click the photo to preview it.</p>
       </div>
       <hr className="projects-divider" />
