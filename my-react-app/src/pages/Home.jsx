@@ -7,14 +7,14 @@ const Home = () => {
       <section className="profile-card">
         <div className="card-header-deco">
           <span>🌿</span>
-          <h2>🐾 Welcome to Reyna&apos;s Cozy Cottage Portfolio 🐾</h2>
+          <h2>🐾 Welcome to Reyna&apos;s Portfolio 🐾</h2>
           <span>🌿</span>
         </div>
 
         <nav className="card-nav-list" aria-label="Portfolio Sections">
           <Link to="/about" className="card-nav-item">
             <div className="circle-icon-wrapper">
-              <img src="/img/img3.jpg" alt="About Me Cat Icon" />
+              <img src="/img/img0.jpg" alt="About Me Cat Icon" />
             </div>
             <span>About Me</span>
           </Link>
