@@ -4,21 +4,21 @@ const Gallery = ({ onSelectPhoto }) => {
   const photos = [
     {
       id: 1,
-      src: '/img/img1.jpg',
+      src: '/img/img3.png',
       title: 'Cottage Garden Companion',
-      caption: '🐾',
+      caption: 'Cozy afternoon tea and sunny window naps 🐾',
     },
     {
       id: 2,
-      src: '/img/img2.jpg',
+      src: '/img/img2.png',
       title: 'Sketchbook & Wildflowers',
-      caption: '🌿',
+      caption: 'Digital and traditional drawing projects 🌿',
     },
     {
       id: 3,
-      src: '/img/img3.jpg',
+      src: '/img/img1.png',
       title: 'Purr-fect Study Corner',
-      caption: '🍵',
+      caption: 'Coding React apps with warm matcha and cat vibes 🍵',
     },
   ];
 
