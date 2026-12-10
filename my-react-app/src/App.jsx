@@ -88,6 +88,8 @@ const PortfolioContent = () => {
 
         <div className={headerStyles.navLinks}>
           <Link to="/">Home</Link>
+          <Link to="/hobbies">Hobbies</Link>
+          <Link to="/gallery">Gallery</Link>
           <button
             className="btn-primary"
             onClick={() => dispatch({ type: 'TOGGLE_THEME' })}
@@ -99,32 +101,30 @@ const PortfolioContent = () => {
 
       <main className="container">
         <Routes>
-          <Route
-            path="/"
-            element={
-              <>
-                <Home />
-                <Gallery onSelectPhoto={handleSelectProject} />
-                <Suspense fallback={<div>Loading Cottage Guestbook...</div>}>
-                  <ContactForm />
-                </Suspense>
-              </>
-            }
-          />
+          <Route path="/" element={<Home />} />
 
           <Route
             path="/about"
             element={
-              <>
-                <section className="profile-card" style={{ margin: '2rem auto' }}>
-                  <h2 style={{ color: 'var(--card-title)' }}>🌿 About Me 🐾</h2>
-                  <p style={{ marginTop: '0.75rem', lineHeight: '1.6' }}>
-                    Hi! I&apos;m Reyna, a 2nd-year BSIT student at Asia Pacific College who loves
-                    cottagecore aesthetics, cats, digital illustration, and building cozy web apps.
-                  </p>
-                </section>
-                <Gallery onSelectPhoto={handleSelectProject} />
-              </>
+              <section className="profile-card" style={{ margin: '2rem auto' }}>
+                <h2 style={{ color: 'var(--card-title)' }}>🌿 About Me 🐾</h2>
+                <p style={{ marginTop: '0.75rem', lineHeight: '1.6' }}>
+                  Hi! I&apos;m Reyna Mae (Ryn), I am 19 y/0 and a 2nd-year BSIT student at Asia Pacific College.        
+                </p>
+              </section>
+            }
+          />
+
+          <Route
+            path="/hobbies"
+            element={
+              <section className="profile-card" style={{ margin: '2rem auto' }}>
+                <h2 style={{ color: 'var(--card-title)' }}>🌿 My Hobbies 🐾</h2>
+                <p style={{ marginTop: '0.75rem', lineHeight: '1.6' }}>
+                  I love spending time with my cats, hanging out
+                  with friends, catching up on sleep, and playing games.
+                </p>
+              </section>
             }
           />
 
@@ -167,6 +167,8 @@ const PortfolioContent = () => {
               </section>
             }
           />
+
+          <Route path="/gallery" element={<Gallery />} />
 
           <Route
             path="/contact"
