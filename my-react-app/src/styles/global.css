@@ -34,6 +34,33 @@ body {
   opacity: 0.92;
 }
 
+button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: 2px solid var(--border);
+  padding: 0.5rem 1.1rem;
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  margin-top: 0.65rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+nav button,
+.carousel-btn,
+.carousel-dot,
+.filter-btn {
+  margin-top: 0;
+}
+
 .home-wrapper {
   display: flex;
   justify-content: center;
@@ -151,4 +178,3 @@ body {
   font-weight: 700;
   letter-spacing: 0.04em;
   cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2
